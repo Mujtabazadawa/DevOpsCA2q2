@@ -1,0 +1,729 @@
+    1  git auth
+    2  git config --global user.name "Almujtaba mohamed"
+    3  git config --global user.email mujtaba.zadawa@gmail.com
+    4  git clone https://github.com/pearse1104/CA1-MONDAY
+    5  ls
+    6  cd CA1 -MONDAY 
+    7  cd CA1-MONDAY 
+    8  ls
+    9  bash runme.txt
+   10  ls
+   11  cat me.txt
+   12  git clone https://github.com/Mujtabazadawa/devopsCA1
+   13  git add runme.txt
+   14  git commit -m "add runme.txt"
+   15  git add me.txt
+   16  git push -u origin main
+   17  cd ~
+   18  pwd
+   19  ls
+   20  git remote add origin https://github.com/Mujtabazadawa/devopsCA1.git
+   21  git branch -M main
+   22  git push -u origin main
+   23  git clone https://github.com/Mujtabazadawa/devopsCA1
+   24  ls
+   25  git add .
+   26  cd devopsCA1
+   27  ls
+   28  git clone https://github.com/pearse1104/CA1-MONDAY
+   29  ls
+   30  cd CA1-MONDAY
+   31  ls
+   32  bash runme.txt
+   33  ls
+   34  git add .
+   35  git commit -m "add runme and me"
+   36  git push -u origin main
+   37  git clone https://github.com/pearse1104/CA1-MONDAY
+   38  git remote add orgin https://github.com/pearse1104/CA1-MONDAY
+   39  ls
+   40  cd CA1-MONDAY
+   41  bash runme.txt
+   42  ls
+   43  cat me.txt
+   44  bash me.txt
+   45  cd devopsCA1
+   46  CD ~
+   47  cd ~
+   48  ls
+   49  cd devopsCA1
+   50  git add runme.txt
+   51  ls
+   52  cd CA1-MONDAY
+   53  ls
+   54  git add .
+   55  git commit -m " add files"
+   56  git status
+   57  git push 
+   58  cd ~
+   59  ls
+   60  cd devopsCA1
+   61  git clone https://github.com/pearse1104/CA1-MONDAY
+   62  git remote add origin https://github.com/pearse1104/CA1-MONDAY
+   63  ls
+   64  git add .
+   65  git push
+   66  cd ~
+   67  ls
+   68  cd CA1-MONDAY
+   69  ls
+   70  git add .
+   71  git push
+   72  gh auth login
+   73  gh config --global user.name "aLMUJTABA mOHAMED"
+   74  git config --global user.name "aLMUJTABA MOHAMED"
+   75  git config --global user.email "mujtaba.zadawa@gmail.comn"
+   76  git config --global user.name 
+   77  ssh -T git@guthub.com
+   78  dit auth
+   79  git auth
+   80  git clone git@github.com:pearse1104/devopsCA2q1.git
+   81  ls
+   82  cd CA1-MONDAY
+   83  cd . .
+   84  cd .
+   85  cd ~
+   86  git clone git@github.com:Mujtabazadawa/DevOpsCA2q1.git
+   87  ls
+   88  git clone git@github.com:Mujtabazadawa/DevOpsCA2q1.git
+   89  https://github.com/Mujtabazadawa/DevOpsCA2q1.git
+   90  git clone https://github.com/Mujtabazadawa/DevOpsCA2q1.git
+   91  ls
+   92  cd CA1-MONDAY
+   93  ls
+   94  cd ~
+   95  cd DevOpsCA2q1
+   96  ls
+   97  cd ~
+   98  cd 
+   99  cd CA1-MONDAY
+  100  ls
+  101  cd ~
+  102  ls
+  103  cd DevOpsCA2q1
+  104  ls
+  105  https://github.com/Mujtabazadawa/DevOpsCA2q1.git
+  106  git pull
+  107  git clone git@github.com:pearse1104/devopsCA2q1.git
+  108  git clone https://github.com/pearse1104/devopsCA2q1.git
+  109  ls
+  110  git pull
+  111  cd devopsCA1
+  112  git pull
+  113  ls
+  114  cd devopsCA2q1
+  115  cd ~
+  116  cd devopsCA2q1
+  117  ls
+  118  cat cicd.yml
+  119  cat index.html
+  120  cd ~
+  121  ls
+  122  cp devopsCA2q1/index.html DevopsCA2q1/
+  123  cd DevOpsCA2q1
+  124  cat > index.html << "EOF"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub CD Deployment</title>
+</head>
+<body>
+  <main>
+    <h1>Deployment Successful</h1>
+    <p>ca2 html hello AI from Pearse.</p>
+  </main>
+</body>
+</html>
+EOF
+
+  125  ls
+  126  mkdir -p .github/workflows
+  127  cat > .github/workflows/cicd.yml << "EOF"
+
+
+  128  cat > .github/workflows/cicd.yml << "EOF"
+
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.htm' # Only triggers if an HTML file is added or modified
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-html:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Validate HTML syntax
+        uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+        with:
+          root: .
+
+  cd-deploy:
+    needs: ci-htm
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+EOF
+
+  129  LS
+  130  ls
+  131  cat > .github/workflows/cicd.yml << "EOF"
+
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.htm' # Only triggers if an HTML file is added or modified
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-html:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Validate HTML syntax
+        uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+        with:
+          root: .
+
+  cd-deploy:
+    needs: ci-htm
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+EOF
+
+  132  cat .github/workflows/cicd.yml
+  133  git add .
+  134  git commit -m "index and cicd"
+  135  git push -u origin main
+  136  cat > .github/workflows/cicd.ym > "EOF"
+  137  cat > .github/workflows/cicd.ym << "EOF"
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.html' # Only triggers if an HTML file is added or modified
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-html:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Validate HTML syntax
+        uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+        with:
+          root: .
+
+  cd-deploy:
+    needs: ci-htm
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+EOF
+
+  138  cat > index.html << "EOF"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub CD Deployment</title>
+</head>
+<body>
+  <main>
+    <h1>Deployment Successful</h1>
+    <p>ca2 html hello AI from Pearse.i changed somethig</p>
+  </main>
+</body>
+</html>
+EOF
+
+  139  git add .
+  140* 
+  141  git push -u origin main
+  142  cat  .github/workflows/cicd.yml
+  143  cat >  .github/workflows/cicd.yml << "EOF"
+  144  git add .
+  145  cat > index.html << "EOF"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub CD Deployment</title>
+</head>
+<body>
+  <main>
+    <h1>Deployment Successful</h1>
+    <p>ca2 html hello AI from Pearse.i changed somethig i fixed it hopefully </p>
+  </main>
+</body>
+</html>
+EOF
+
+  146  git add .
+  147  git commit -m " I FIXED CICD"
+  148  git push -u origin main
+  149  git pull
+  150  git push -u origin main
+  151  cat > index.html << "EOF"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub CD Deployment</title>
+</head>
+<body>
+  <main>
+    <h1>Deployment Successful</h1>
+    <p>ca2 html hello AI from Pearse.i changed somethig i fixed it hopefully this time </p>
+  </main>
+</body>
+</html>
+EOF
+
+  152  cat > .github
+  153  cat > .github/workflows/cicd.yml << "EOF"
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.html' # Only triggers if an HTML file is added or modified
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-html:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Validate HTML syntax
+        uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+        with:
+          root: .
+
+  cd-deploy:
+    needs: ci-html
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+EOF
+
+  154  cat .github/workflows/cicd.yml
+  155  git pull
+  156  git it add .
+  157  git add .
+  158  git commit -m "v"
+  159  git push -u origin main
+  160  git pull
+  161  git config pull.rebase false
+  162  git pull
+  163  git push -u origin main
+  164  cat .github/workflows/cicd.yml
+  165  whoami > Me.txt
+  166  history > History.txtx
+  167  history > History.txt
+  168  git add .
+  169  git commit -m "who ami and history"
+  170  git push origin main
+  171  cd ~
+  172  git clone git@github.com:pearse1104/devopsCA2q2.git
+  173  git clone https://github.com/pearse1104/devopsCA2q2.git
+  174  ls
+  175  cd devopsCA2q2
+  176  ls
+  177  cat bash-ci.yml
+  178  cat hello.sh
+  179  cat index.html
+  180  cd ~
+  181  git clone https://github.com/Mujtabazadawa/DevOpsCA2q2.git
+  182  cat > index.html << "EOF"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub CD Deployment</title>
+</head>
+<body>
+  <main>
+    <h1>Deployment Successful</h1>
+    <p>ca2 boo AI from Pearse.</p>
+  </main>
+</body>
+</html>
+EOF
+
+  183  cat > hello.sh << "EOF"
+echo ca2 bash CD AI from Pearse
+EOF
+
+  184  mkdir -p .github/workflows
+  185  cat > .github/workflows << "EOF"
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.html' # Only triggers if an HTML file is added or modified
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax & ShellCheck Linter
+        run: |
+          # Find all .sh files in the repo and check each one
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"      # Built-in Bash syntax check
+            shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+
+  186  cat > .github/workflows/bash-ci.yml << "EOF"
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.html' # Only triggers if an HTML file is added or modified
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax & ShellCheck Linter
+        run: |
+          # Find all .sh files in the repo and check each one
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"      # Built-in Bash syntax check
+            shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+EOF
+
+  187  cat > .github/workflows/bash-ci.yml << "EOF"
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh' # Only triggers if sh
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax & ShellCheck Linter
+        run: |
+          # Find all .sh files in the repo and check each one
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"      # Built-in Bash syntax check
+            shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+EOF
+
+  188  git add .
+  189  ls
+  190  cd DevOpsCA2q2
+  191  ls
+  192  mkdir -p .github/workflows
+  193  cat > .github/workflows/bash-ci.yml << "EOF"
+> name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh' # Only triggers if sh
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax & ShellCheck Linter
+        run: |
+          # Find all .sh files in the repo and check each one
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"      # Built-in Bash syntax check
+            shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+EOF
+
+  194  cat > hello.sh << "EOF"
+echo ca2 bash CD AI from Pearse
+EOF
+
+  195  cat > index.html << "EOF"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub CD Deployment</title>
+</head>
+<body>
+  <main>
+    <h1>Deployment Successful</h1>
+    <p>ca2 boo AI from Pearse.</p>
+  </main>
+</body>
+</html>
+EOF
+
+  196  git add .
+  197  git commit -m "index hello bash"
+  198  git push -u origin main
+  199  cat > hello.sh << "EOF"
+echo ca2 bash CD AI from Pearse hi back
+EOF
+
+  200  cat > .github/workflows/bash-ci.yml << "EOF"
+> name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh' # Only triggers if sh
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax & ShellCheck Linter
+        run: |
+          # Find all .sh files in the repo and check each one
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"      # Built-in Bash syntax check
+            shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+EOF
+
+  201  cat > .github/workflows/bash-ci.yml << "EOF"
+> name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh' # Only triggers if sh
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax & ShellCheck Linter
+        run: |
+          # Find all .sh files in the repo and check each one
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"      # Built-in Bash syntax check
+            shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+EOF
+
+  202  git add .
+  203  git commit -m "itll run"
+  204  git push origin main
+  205  git branch BASH-CI
+  206  cat > .github/workflows/bash-ci.yml << "EOF"
+> name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ BASH-CI ]
+    paths:
+      - '**.sh' # Only triggers if sh
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax & ShellCheck Linter
+        run: |
+          # Find all .sh files in the repo and check each one
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"      # Built-in Bash syntax check
+            shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+
+EOF
+
+  207  git switch BASH-CI
+  208  cat > hello.sh << "EOF2
+  209  cat > hello.sh << "EOF
+123 change
+EOF
+  210  cat > hello.sh << "EOF"
+change
+EOF
+
+  211  GIT ADD .
+  212  GIT COMMIT -m "change"
+  213  git push -u orgin main
+  214  git push -u origin main
+  215  git add .
+  216  git commit -m "change"
+  217  git push -u origin main
+  218  git switch main
+  219  git merge BRANCH-CI
+  220  history > History.txt
